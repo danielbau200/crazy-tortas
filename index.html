@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crazy Tortas — La Casa del Foráneo</title>
+  <meta name="description"
+    content="Crazy Tortas: Las mejores tortas de la barda y especialidades en Ciudad Madero. Menú digital y promociones." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css?v=2.1" />
+  <script src="script.js?v=2.1" defer></script>
+</head>
+
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand">
+        <img src="logo.png" alt="Crazy Tortas" class="nav-logo" />
+        <span class="brand-name">CRAZY <span class="accent-text">TORTAS</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#catalogo" class="nav-link">Menú</a></li>
+        <li><a href="#promo-section" class="nav-link">Promoción</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+      <a href="https://wa.me/528331855582" target="_blank" class="btn btn-nav-cta">Pedir Ahora</a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="nav-mobile">
+      <a href="#catalogo" class="mobile-link">Menú</a>
+      <a href="#promo-section" class="mobile-link">Promoción</a>
+      <a href="#contacto" class="mobile-link">Contacto</a>
+      <a href="https://wa.me/528331855582" target="_blank" class="btn btn-nav-cta mobile-cta">Pedir Ahora</a>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero-section" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-left-wrapper">
+        <div class="hero-welcome-card">
+          <div class="divider"></div>
+          <h1 class="hero-title">
+            Bienvenido a <em>Crazy Tortas</em>
+          </h1>
+          <p class="hero-desc">
+            Solo ingredientes frescos, pan del día, aguas de temporada y descuentos para estudiantes.
+          </p>
+          <div class="hero-ctas">
+            <a href="#catalogo" class="btn btn-primary btn-lg">Ver el menú</a>
+            <a href="#contacto" class="btn btn-outline">Contacto</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <img src="pierna_con_trompo.png" alt="Pierna con Trompo — Crazy Tortas" class="hero-img" />
+        <div class="hero-img-caption">Preparado al momento · Ingredientes frescos</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CATÁLOGO ═══ -->
+  <section class="catalog-section" id="catalogo">
+    <div class="container">
+
+      <div class="section-header">
+        <span class="section-label">CARTA DIGITAL</span>
+        <h2 class="section-title">Nuestras especialidades</h2>
+        <p class="section-desc">Cada torta preparada al momento con ingredientes frescos. Precios exclusivos en tienda.</p>
+      </div>
+
+      <div class="filter-tabs" id="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="premium">Premium · $80</button>
+        <button class="filter-btn" data-filter="clasicas">Clásicas</button>
+        <button class="filter-btn" data-filter="economicas">Económicas</button>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid">
+
+        <!-- TORTA LOCA — $80 -->
+        <article class="food-card" data-category="premium">
+          <div class="food-card-img-wrap">
+            <img src="torta_loca.png" alt="Torta Loca" class="food-card-img" />
+            <span class="food-card-tag food-card-tag--star">★ Especialidad</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Torta Loca</h3>
+              <span class="food-card-price">$80</span>
+            </div>
+            <p class="food-card-desc">La especialidad de la Casa. Torta de la Barda con carne de cerdo al pastor.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20una%20Torta%20Loca%20%2480" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+        <!-- PIERNA CON TROMPO — $80 -->
+        <article class="food-card" data-category="premium">
+          <div class="food-card-img-wrap">
+            <img src="pierna_con_trompo.png" alt="Pierna con Trompo" class="food-card-img" />
+            <span class="food-card-tag">Premium</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Pierna con Trompo</h3>
+              <span class="food-card-price">$80</span>
+            </div>
+            <p class="food-card-desc">Pierna de cerdo mezclada con carne al pastor, frijolitos, lechuga, tomate, cebolla, aguacate y aderezo de mayonesa.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20una%20Pierna%20con%20Trompo%20%2480" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+        <!-- TORTA DE PIERNA — $70 -->
+        <article class="food-card" data-category="clasicas">
+          <div class="food-card-img-wrap">
+            <img src="torta_pierna.png" alt="Torta de Pierna" class="food-card-img" />
+            <span class="food-card-tag">Clásica</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Torta de Pierna</h3>
+              <span class="food-card-price">$70</span>
+            </div>
+            <p class="food-card-desc">Pan francés, frijol, lechuga, pierna de cerdo, aderezo de mayonesa, tomate, cebolla y aguacate.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20una%20Torta%20de%20Pierna%20%2470" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+        <!-- TORTA DE LA BARDA — $60 -->
+        <article class="food-card" data-category="clasicas">
+          <div class="food-card-img-wrap">
+            <img src="torta_de_la_barda.png" alt="Torta de la Barda" class="food-card-img" />
+            <span class="food-card-tag">Clásica</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Torta de la Barda</h3>
+              <span class="food-card-price">$60</span>
+            </div>
+            <p class="food-card-desc">Pan francés, frijol, jamón, queso de puerco, queso amarillo, tomate, cebolla, aguacate, queso fresco, chorizo, carne deshebrada y salsa verde con chicharrón.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20una%20Torta%20de%20la%20Barda%20%2460" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+        <!-- CHEVEZ — $60 -->
+        <article class="food-card" data-category="clasicas">
+          <div class="food-card-img-wrap">
+            <img src="chevez.png" alt="Chevez" class="food-card-img" />
+            <span class="food-card-tag">Clásica</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Chevez</h3>
+              <span class="food-card-price">$60</span>
+            </div>
+            <p class="food-card-desc">Pan francés, frijolitos, jamón, chicharrón de cáscara, carne deshebrada, aguacate y queso fresco.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20una%20Chevez%20%2460" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+        <!-- HUEVITO CON SALCHICHA — $40 -->
+        <article class="food-card" data-category="economicas">
+          <div class="food-card-img-wrap">
+            <img src="huevito_con_salchicha.png" alt="Huevito con Salchicha" class="food-card-img" />
+            <span class="food-card-tag">Económica</span>
+          </div>
+          <div class="food-card-body">
+            <div class="food-card-title-row">
+              <h3 class="food-card-name">Huevito con Salchicha</h3>
+              <span class="food-card-price">$40</span>
+            </div>
+            <p class="food-card-desc">Huevito con jamón, base de frijol, lechuga, tomate, cebolla y aguacate.</p>
+            <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20ordenar%20un%20Huevito%20con%20Salchicha%20%2440" target="_blank" class="btn btn-card">Pedir esta</a>
+          </div>
+        </article>
+
+      </div><!-- /catalog-grid -->
+
+      <p class="catalog-note">* Precios exclusivos en tienda. El costo de ingredientes extra varía según la porción. Consulta en barra.</p>
+
+    </div>
+  </section>
+
+  <!-- ═══ PROMO ═══ -->
+  <section class="promo-section" id="promo-section">
+    <div class="container promo-inner">
+
+      <div class="promo-text-col">
+        <span class="section-label">PROMOCIÓN ESPECIAL</span>
+        <h2 class="promo-title">Combo Crazy</h2>
+        <p class="promo-subtitle">El paquete perfecto para el día:</p>
+        <ul class="promo-checklist">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            1 Torta de la Barda
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            1 Escuis de Hierro (600 ml)
+          </li>
+        </ul>
+        <div class="promo-price-display">
+          <span class="promo-currency">$</span>
+          <span class="promo-amount">90</span>
+          <span class="promo-label">todo incluido</span>
+        </div>
+        <a href="https://wa.me/528331855582?text=Hola!%20Quiero%20el%20Combo%20Crazy%20de%20%2490"
+          target="_blank" class="btn btn-primary btn-lg">Pedir el Combo por WhatsApp</a>
+      </div>
+
+      <div class="promo-image-col">
+        <img src="torta_de_la_barda.png" alt="Combo Crazy — Torta de la Barda" class="promo-img" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer" id="contacto">
+    <div class="container footer-columns">
+
+      <div class="footer-col">
+        <div class="footer-logo-title">
+          <img src="logo.png" alt="Crazy Tortas" class="footer-logo" />
+          <span>CRAZY TORTAS</span>
+        </div>
+        <p class="footer-desc">
+          La Casa del Foráneo. Tortas de la barda hechas con los ingredientes más frescos de la ciudad.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>CONTACTO & REDES</h5>
+        <ul>
+          <li>
+            <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            <a href="https://www.instagram.com/lasincreiblestortaslocas" target="_blank">@lasincreiblestortaslocas</a>
+          </li>
+          <li>
+            <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+            <a href="https://www.facebook.com/Crazy-tortas" target="_blank">Crazy-tortas</a>
+          </li>
+          <li>
+            <svg class="icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+            </svg>
+            <a href="https://wa.me/528331855582" target="_blank">WhatsApp: 833 185 5582</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>NAVEGACIÓN</h5>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#catalogo">Menú</a></li>
+          <li><a href="#promo-section">Promoción</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-inner">
+        <span>© 2022 Crazy Tortas — La Casa del Foráneo.</span>
+        <span>Ciudad Madero, Tamaulipas, México.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
